@@ -7,6 +7,9 @@ At that point of time, the Empire's claimed chunks can be unclaimed by other emp
 # Compatibility
 This mod is compatible with user generated protection files: https://github.com/Andrew2070/Empires-Mod-Protection-Files
 
+# Download Links:
+You can download the latest, updated versions of the mod on [CurseForge](https://minecraft.curseforge.com/projects/empires-mod/):
+
 # Help 
 If you have any issues with the mod, including compatibility with clients and servers for modpacks, please check your config and if you 
 are still having issues, join our Discord, and go to the #support text channel and follow the directions for posting your issues. You can
