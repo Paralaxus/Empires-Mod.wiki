@@ -1,95 +1,82 @@
-MyTown2 Commands!!
+# Empire Commands:
 There are 5 sections to this guide please select from below to see what section properly suits you.
 
 •	Section 1: Quick list of commands.
 
-•	Section 2: Introduction to creating your town.
+•	Section 2: Introduction to creating your Empire.
 
-•	Section 3: Common commands for your own town.
+•	Section 3: Common commands for your own Empire.
 
-•	Section 3.1: Commands for Mayors
+•	Section 3.1: Commands for Leaders/Officers
 
-•	Section 3.2: Commands for Residents (the members of your town)
+•	Section 3.2: Commands for Citizens
 
 • Section 4: Plots
 
 •	Section 5: TL;DR (Too Long Didn't Read)
 
 Section 1: Quick list of commands:
-•	Town help: /t help
+•	Empire help: /empire help
 
     Gives you a list of commands.
-•	New town: /t new [name]
+•	New Empire: /empire create [name]
 
-    Makes a new town.
-•	Rename town: /t rename
+    Makes a new Empire.
+•	Rename Empire: /empire rename
 
-    Renames your town.
-•	Claim land: /t claim
+    Renames your Empire.
+•	Claim land: /empire claim
 
     Claims the chunk you are in.
-•	Un-claim land: /t unclaim
+•	Un-claim land: /empire unclaim
+
+    OverClaims the chunk you are in.
+•   Un-claim land: /empire overclaim
 
     Removes the claim of the chunk you are in. (Makes everything in it **vulnerable to griefers!**) 
-•	Set town spawn: /t setspawn
+•	Set Empire spawn: /empire setspawn
 
-    Sets the spawn of the town.
-•	Use town spawn: /t spawn
+    Sets the spawn of the Empire.
+•	Use Empire spawn: /empire spawn
 
     Teleports the player to spawn.
-•	Town info: /t info [name]
+•	Empire info: /empire info [name]
 
-    Gives info about a town.
-•	A List of towns: /t list
+    Gives info about a Empire.
+•	A List of Empires: /empire list
 
-    Lists all the towns.
-•	Town claims map: /t map on|off
+    Lists all the Empires.
+•	Empire claims map: /empire map on|off
 
     Gives a map of all the nearby claimed chunk.
-•	Player Info: /t res [name]
+•	Player Info: /empire res [name]
 
     Gives info about a player.
-•	Invite players to town: /t invite [name]
+•	Invite players to Empire: /empire invite [name]
 
-    Invite players to your town.
-•	Invite players to town: /t invites
+    Invite players to your Empire.
+•	Invite players to Empire: /empire invites
 
-    Lists all your invites from other towns.
-•	Kick players from town: /t kick [name]
+    Lists all your invites from other Empires.
+•	Kick players from Empire: /empire kick [name]
 
-    Removes the resident from your town.
-•	Accept town invite: /t accept
+    Removes the resident from your Empire.
+•	Accept Empire invite: /empire accept
 
-    Accepts the invite to join a town
-•	Refuse town invite: /t refuse
+    Accepts the invite to join a Empire
+•	Refuse Empire invite: /empire refuse
 
-    Refuses the invite to join a town
-•	Leave town: /t leave [Town name]
+    Refuses the invite to join a Empire
+•	Leave Empire: /empire leave [Empire name]
 
-    Leaves the town you specified.
-•	Delete town: /t delete
+    Leaves the Empire you specified.
+•	Delete Empire: /empire delete
 
-    Deletes your town.
-•	To add|remove a friend: /t friend add|remove [name]
+    Deletes your Empire.
 
-    Adds or removes a friend.
-(Nations are coming soon)
-
-• Plots: /t plot help
+• Plots: /empire plot help
 
     Lists all the command for plots.
-Section 2: Introduction to creating your town:
-In this section you will learn, how you can create your own town with MyTown2
 
-The first thing you have to do is finding a nice place were you want to settle down. If you have found your place the next thing to do is checking the chunks around you. If you have NEI installed you can simply press F9 to show up the chunks around you.
-
-
-
-Check twice to stand in the correct place and use the following command to create your town:
-
-/t new <name of your town>
-
-Depending on your server configuration you may have to pay something for creating a town.
-
-Congratulations in creating your first town!
-Section 2.1: Plots (To come)
+# Section 2: Introduction to creating your Empire:
+In this section you will learn, how you can create your own Empire with MyEmpire2
