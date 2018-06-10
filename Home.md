@@ -25,3 +25,4 @@ Jack202020 - Graphics/UI
 Main Repository: https://github.com/Andrew2070/Empires-Mod/
 Protection Files:https://github.com/Andrew2070/Empires-Mod-Protection-Files
 Discord Link: https://discord.gg/p6Vsdqq
+CurseForge: https://minecraft.curseforge.com/projects/empires-mod/
