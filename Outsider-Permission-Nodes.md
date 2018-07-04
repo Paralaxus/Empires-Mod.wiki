@@ -16,7 +16,7 @@
 >> /empire
 >>> Parent Permission Node For All Outsider Commands
 
-> **Empires.cmd.outsider.res **
+> **Empires.cmd.outsider.res**
 >>/empire citizen <username>
 >>>Returns Information About A Citizen
 
