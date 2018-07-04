@@ -55,7 +55,7 @@
 
 > **Empires.cmd.outsider.help**
 >>/empire help <page #>
->>>Displays A List Of All Available Commands, Which Can Be Hovered Over For More Information.
+>>>Displays A List Of All Available Commands, Can Be Hovered Over For More Info.
 
 ***
 
@@ -67,11 +67,11 @@
 
 > **Empires.cmd.outsider.invites**
 >>/empire invites
->>>Returns A List of All Invitations Extended To The Player By Various Empires.
+>>>Returns A List of All Invitations Extended To The Player.
 
 ***
 
 > **Empires.cmd.outsider.prices**
 >>/empire prices
->>>Returns A List of All Prices Associated With Different Commands, ie land claiming, warps, etc.
+>>>Returns A List of All Prices Associated With Different Commands
 ***
