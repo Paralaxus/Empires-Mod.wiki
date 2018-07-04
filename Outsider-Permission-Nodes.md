@@ -55,7 +55,7 @@
 
 > **Empires.cmd.outsider.help**
 >>/empire help <page #>
->>>Displays A List Of All Available Commands, Can Be Hovered Over For More Info.
+>>>Displays A List Of Available Commands, Can Be Hovered Over For More Info.
 
 ***
 
