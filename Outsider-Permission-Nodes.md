@@ -29,7 +29,7 @@
 
 > **Empires.cmd.outsider.map**
 >>/empire map
->>>Displays An Interactive Map Of Empire Territories (In Chat) (Gray/[#] = unclaimed)
+>>>Displays An Interactive Map Of Empire Claims (In Chat) (Gray/[#] = unclaimed)
 
 > **Empires.cmd.outsider.accept**
 >>/empire accept <empire>
