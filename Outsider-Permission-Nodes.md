@@ -3,13 +3,12 @@
 ***
 
 ## Outsiders (Players without an Empire):
-
+**_[All Permission Nodes Come with - (exception) and * (all) support]_**
 ***
 
 > Node:
 >> Command Syntax:
 >>> Brief Description:
->>>>**_[All Permission Nodes Come with - (exception) and * (all) support]_**
 ***
 
 > **Empires.cmd.outsider**
