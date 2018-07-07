@@ -1,4 +1,4 @@
-# Configuration file
+`# Configuration file
 
 Citizens {
     # The amount of power a player loses when they die:
@@ -216,3 +216,4 @@ protection {
 }
 
 
+`
